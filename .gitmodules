@@ -1,9 +1,12 @@
-[submodule "home-assistant-addon-olm"]
-	path = home-assistant-addon-olm
-	url = https://github.com/StMond/home-assistant-addon-olm.git
-[submodule "home-assistant-addon-newt"]
-	path = home-assistant-addon-newt
-	url = https://github.com/StMond/home-assistant-addon-newt.git
+[submodule "home-assistant-app-olm"]
+	path = home-assistant-app-olm
+	url = https://github.com/StMond/home-assistant-app-olm.git
+[submodule "home-assistant-app-newt"]
+	path = home-assistant-app-newt
+	url = https://github.com/StMond/home-assistant-app-newt.git
 [submodule "home-assistant-addon-phev2mqtt"]
 	path = home-assistant-addon-phev2mqtt
 	url = https://github.com/StMond/home-assistant-addon-phev2mqtt.git
+[submodule "home-assistant-app-airtsp2ice"]
+	path = home-assistant-app-airtsp2ice
+	url = https://github.com/StMond/home-assistant-app-airtsp2ice.git
